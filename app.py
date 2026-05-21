@@ -9,9 +9,6 @@ save_directory = '/content/drive/MyDrive/Análisis de datos con IA/Preparación 
 try:
     # Asegúrate de usar los nombres correctos de los escaladores cargados
     best_knn_model = joblib.load(os.path.join('best_knn_model.joblib'))
-    scaler_loan_luxury = joblib.load(os.path.join('minmax_scaler_loan_luxury.joblib'))
-    scaler_assets_standard = joblib.load(os.path.join( 'standard_scaler_assets.joblib'))
-    scaler_loan_cibil = joblib.load(os.path.join('minmax_scaler_loan_cibil.joblib'))
     label_encoder = joblib.load(os.path.join('label_encoder_loan_status.joblib'))
 except Exception as e:
     st.error(f"Error al cargar el modelo o los codificadores: {e}")
